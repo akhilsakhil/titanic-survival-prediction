@@ -130,7 +130,7 @@ titanic-survival-prediction/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/titanic-survival-prediction.git
+   git clone https://github.com/akhilsakhil/titanic-survival-prediction.git
    ```
 
 2. Navigate to the project directory:
@@ -173,7 +173,7 @@ The dataset contains passenger information such as age, sex, passenger class, fa
 
 **YOUR NAME**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/akhilsakhil
 
 ---
 
